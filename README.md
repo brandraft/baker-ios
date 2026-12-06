@@ -1,6 +1,19 @@
-# baker
-
-**baker** is an offline-first food and strength-training logger for iOS. Your diary stays on your iPhone with no account required.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/icon-dark.png">
+    <img src=".github/assets/icon-light.png" width="96" height="96" alt="baker app icon">
+  </picture>
+</p>
+<h1 align="center">baker</h1>
+<p align="center">An open source food and strength diary for iPhone.</p>
+<p align="center">
+  <a href="https://apps.apple.com/app/id6784975733">
+    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="44" alt="Download on the App Store">
+  </a>
+</p>
+<p align="center">
+  <img src=".github/assets/screenshots.png" width="720" alt="baker screens: today's diary, a photo scan being reviewed, and a workout in progress">
+</p>
 
 ## What it does
 

@@ -1,0 +1,24 @@
+{
+  "about": "Pins the analysed-meal path against the bundled food bank: each model item (description, grams) must match foodId first, and the diary must compute these per-item totals and meal totals from the food's per-100 g values. A null foodId means no match. Change deliberately with the matcher, the bank or the rounding, never to make a failing case pass.",
+  "meals": [
+    {
+      "fixture": "photo",
+      "items": [
+        {"description": "chicken, roasted", "grams": 180, "foodId": "fdc:2705932", "totals": {"calories": 297, "protein": 49.1, "carbs": 0, "fat": 9.6}},
+        {"description": "basmati rice, cooked", "grams": 250, "foodId": "fdc:2708402", "totals": {"calories": 323, "protein": 6.7, "carbs": 70, "fat": 0.7}},
+        {"description": "vegetable oil", "grams": 10, "foodId": "fdc:2710180", "totals": {"calories": 90, "protein": 0, "carbs": 0, "fat": 10}},
+        {"description": "onion, raw", "grams": 30, "foodId": "fdc:2709795", "totals": {"calories": 11, "protein": 0.3, "carbs": 2.5, "fat": 0}}
+      ],
+      "totals": {"calories": 721, "protein": 56.1, "carbs": 72.5, "fat": 20.3}
+    },
+    {
+      "fixture": "describe",
+      "items": [
+        {"description": "egg, scrambled", "grams": 120, "foodId": "fdc:2707198", "totals": {"calories": 222, "protein": 13.9, "carbs": 1.1, "fat": 18}},
+        {"description": "bread, white, toasted", "grams": 28, "foodId": "fdc:2707599", "totals": {"calories": 82, "protein": 2.9, "carbs": 15.1, "fat": 1.1}},
+        {"description": "za'atar", "grams": 2, "foodId": null, "totals": null}
+      ],
+      "totals": {"calories": 304, "protein": 16.8, "carbs": 16.2, "fat": 19.1}
+    }
+  ]
+}

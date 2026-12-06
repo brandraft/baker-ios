@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BakerScanProxyURL</key>
+	<string>$(BAKER_SCAN_PROXY_URL)</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Fonts/InstrumentSerif-Italic.ttf</string>
+		<string>Fonts/InstrumentSerif-Regular.ttf</string>
+		<string>Fonts/Newsreader-Italic[opsz,wght].ttf</string>
+		<string>Fonts/Newsreader[opsz,wght].ttf</string>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+    <array><dict>
+        <key>UTTypeIdentifier</key><string>dev.brandraft.baker.backup</string>
+        <key>UTTypeDescription</key><string>baker diary backup</string>
+        <key>UTTypeConformsTo</key><array><string>public.zip-archive</string></array>
+        <key>UTTypeTagSpecification</key><dict>
+            <key>public.filename-extension</key><array><string>bakerbackup</string></array>
+        </dict>
+    </dict></array>
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>BAKER_ICLOUD_CONTAINER</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key><true/>
+			<key>NSUbiquitousContainerName</key><string>baker</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key><string>Any</string>
+		</dict>
+	</dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>baker</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>baker</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>baker uses the camera to photograph meals, scan barcodes and read nutrition labels. Photos of labels are read on your iPhone.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>baker needs photo library access to choose meal photos.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Automatic</string>
+</dict>
+</plist>

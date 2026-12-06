@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05985990C98E0BB91B508FF2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 367A0CE21F4F326BCC1387B6 /* Assets.xcassets */; };
+		05985990C98E0BB91B508FF3 /* FixtureAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 367A0CE21F4F326BCC1387B7 /* FixtureAssets.xcassets */; };
+		0BCB3B6A25AAF3C3FDD75282 /* BakerNutrition in Frameworks */ = {isa = PBXBuildFile; productRef = 2546908F53275EBA90303FD2 /* BakerNutrition */; };
+		166434992D449502113159CB /* NativeRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A203D814ED75CF2C877D9A91 /* NativeRootView.swift */; };
+		1BB08295F68D5C3D931CAAB7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D766A73DA82459ACD4B9EB00 /* PrivacyInfo.xcprivacy */; };
+		250554922880E56AE181D8BC /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 5CD37F923F6FCF1F3067998E /* InfoPlist.strings */; };
+		36458565D0105E6140CAB3AE /* BakerNativeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70F11395B3244826F1BE491C /* BakerNativeApp.swift */; };
+		B20000000000000000000001 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* AppIcon.icon */; };
+		D720C8DDDE541D7513D2DDEC /* BakerLedger in Frameworks */ = {isa = PBXBuildFile; productRef = 7D71EEC6AEAFE769C268C9C5 /* BakerLedger */; };
+		E40F8C0DACC43CA964CC5D90 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 32326D407A40F73631F6754A /* Foundation.framework */; };
+		FB5000000000000000000001 /* BakerCloud in Frameworks */ = {isa = PBXBuildFile; productRef = FB5000000000000000000002 /* BakerCloud */; };
+		FD0000000000000000000201 /* BakerFoodFacts in Frameworks */ = {isa = PBXBuildFile; productRef = FD0000000000000000000202 /* BakerFoodFacts */; };
+		FE0400000000000000000003 /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = FE0300000000000000000003 /* Fonts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C0DE0000000000000000AA12 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 675F3F3F629E5AA183DC0487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B1AAA01EA90A4F9E3426D96;
+			remoteInfo = BakerNative;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		195F1EC1300BC6A700D27E9E /* BakerNative.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BakerNative.entitlements; sourceTree = "<group>"; };
+		32326D407A40F73631F6754A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		367A0CE21F4F326BCC1387B6 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = App/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		367A0CE21F4F326BCC1387B7 /* FixtureAssets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = FixtureAssets.xcassets; path = App/Resources/PreviewContent/FixtureAssets.xcassets; sourceTree = "<group>"; };
+		5CD37F923F6FCF1F3067998E /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = App/Resources/en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		70F11395B3244826F1BE491C /* BakerNativeApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BakerNativeApp.swift; path = App/BakerNativeApp.swift; sourceTree = "<group>"; };
+		A203D814ED75CF2C877D9A91 /* NativeRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NativeRootView.swift; path = App/NativeRootView.swift; sourceTree = "<group>"; };
+		ABB95B5912D490E2209A1279 /* baker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = baker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20000000000000000000002 /* AppIcon.icon */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.iconcomposer.icon; name = AppIcon.icon; path = App/Resources/AppIcon.icon; sourceTree = "<group>"; };
+		C0DE0000000000000000AA02 /* BakerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BakerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D766A73DA82459ACD4B9EB00 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = App/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F4000000000000000000000B /* Baker.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = Baker.xcconfig; path = App/Config/Baker.xcconfig; sourceTree = "<group>"; };
+		F4000000000000000000000C /* BakerPlus.storekit */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = BakerPlus.storekit; path = App/Config/BakerPlus.storekit; sourceTree = "<group>"; };
+		FE0300000000000000000003 /* Fonts */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; name = Fonts; path = App/Resources/Fonts; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5A0000000000000000000001 /* Features */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App/Features;
+			sourceTree = "<group>";
+		};
+		5A0000000000000000000002 /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App/Services;
+			sourceTree = "<group>";
+		};
+		5A0000000000000000000003 /* BakerCore */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			name = BakerCore;
+			path = ../packages/BakerCore/Sources/BakerCore;
+			sourceTree = "<group>";
+		};
+		5A0000000000000000000004 /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F05774CC61C6FD1A743780B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E40F8C0DACC43CA964CC5D90 /* Foundation.framework in Frameworks */,
+				D720C8DDDE541D7513D2DDEC /* BakerLedger in Frameworks */,
+				FB5000000000000000000001 /* BakerCloud in Frameworks */,
+				FD0000000000000000000201 /* BakerFoodFacts in Frameworks */,
+				0BCB3B6A25AAF3C3FDD75282 /* BakerNutrition in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0DE0000000000000000AA07 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		172CCD70E6BDE0C31FA64136 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				367A0CE21F4F326BCC1387B6 /* Assets.xcassets */,
+				367A0CE21F4F326BCC1387B7 /* FixtureAssets.xcassets */,
+				B20000000000000000000002 /* AppIcon.icon */,
+				FE0300000000000000000003 /* Fonts */,
+				5CD37F923F6FCF1F3067998E /* InfoPlist.strings */,
+				D766A73DA82459ACD4B9EB00 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		5918C28EC0D535E9C9256FF1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ABB95B5912D490E2209A1279 /* baker.app */,
+				C0DE0000000000000000AA02 /* BakerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A3840108E8A72D4093BCF7C5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B7984D306CAA8F4A6232E1C1 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B7984D306CAA8F4A6232E1C1 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				32326D407A40F73631F6754A /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		C3E3E58C86973F662A1B33EF = {
+			isa = PBXGroup;
+			children = (
+				5A0000000000000000000004 /* UITests */,
+				195F1EC1300BC6A700D27E9E /* BakerNative.entitlements */,
+				5918C28EC0D535E9C9256FF1 /* Products */,
+				A3840108E8A72D4093BCF7C5 /* Frameworks */,
+				E92A35224ACADF454F2352F8 /* App */,
+				5A0000000000000000000003 /* BakerCore */,
+				172CCD70E6BDE0C31FA64136 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		E92A35224ACADF454F2352F8 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				70F11395B3244826F1BE491C /* BakerNativeApp.swift */,
+				A203D814ED75CF2C877D9A91 /* NativeRootView.swift */,
+				F4000000000000000000000B /* Baker.xcconfig */,
+				F4000000000000000000000C /* BakerPlus.storekit */,
+				5A0000000000000000000001 /* Features */,
+				5A0000000000000000000002 /* Services */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B1AAA01EA90A4F9E3426D96 /* BakerNative */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CDB3448C1EF4FA70D24A77B /* Build configuration list for PBXNativeTarget "BakerNative" */;
+			buildPhases = (
+				35CC506D4545A90F07B6F49C /* Sources */,
+				F05774CC61C6FD1A743780B8 /* Frameworks */,
+				CF90709A92FA5F885D9E4784 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5A0000000000000000000001 /* Features */,
+				5A0000000000000000000002 /* Services */,
+				5A0000000000000000000003 /* BakerCore */,
+			);
+			name = BakerNative;
+			packageProductDependencies = (
+				7D71EEC6AEAFE769C268C9C5 /* BakerLedger */,
+				FB5000000000000000000002 /* BakerCloud */,
+				FD0000000000000000000202 /* BakerFoodFacts */,
+				2546908F53275EBA90303FD2 /* BakerNutrition */,
+			);
+			productName = baker;
+			productReference = ABB95B5912D490E2209A1279 /* baker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C0DE0000000000000000AA01 /* BakerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0DE0000000000000000AA10 /* Build configuration list for PBXNativeTarget "BakerUITests" */;
+			buildPhases = (
+				C0DE0000000000000000AA06 /* Sources */,
+				C0DE0000000000000000AA07 /* Frameworks */,
+				F4000000000000000000000E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C0DE0000000000000000AA11 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5A0000000000000000000004 /* UITests */,
+			);
+			name = BakerUITests;
+			productName = BakerUITests;
+			productReference = C0DE0000000000000000AA02 /* BakerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		675F3F3F629E5AA183DC0487 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = BFABC3F50B5408947569B4D2 /* Build configuration list for PBXProject "baker" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C3E3E58C86973F662A1B33EF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BC7E739CF952CF76E6DE6D78 /* XCLocalSwiftPackageReference "../packages/BakerLedger" */,
+				FB5000000000000000000003 /* XCLocalSwiftPackageReference "../packages/BakerCloud" */,
+				FD0000000000000000000203 /* XCLocalSwiftPackageReference "../packages/BakerFoodFacts" */,
+				98C7793E8E207ED0D240E63B /* XCLocalSwiftPackageReference "../packages/BakerNutrition" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5918C28EC0D535E9C9256FF1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2B1AAA01EA90A4F9E3426D96 /* BakerNative */,
+				C0DE0000000000000000AA01 /* BakerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4000000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF90709A92FA5F885D9E4784 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05985990C98E0BB91B508FF2 /* Assets.xcassets in Resources */,
+				05985990C98E0BB91B508FF3 /* FixtureAssets.xcassets in Resources */,
+				B20000000000000000000001 /* AppIcon.icon in Resources */,
+				FE0400000000000000000003 /* Fonts in Resources */,
+				250554922880E56AE181D8BC /* InfoPlist.strings in Resources */,
+				1BB08295F68D5C3D931CAAB7 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		35CC506D4545A90F07B6F49C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36458565D0105E6140CAB3AE /* BakerNativeApp.swift in Sources */,
+				166434992D449502113159CB /* NativeRootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0DE0000000000000000AA06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C0DE0000000000000000AA11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B1AAA01EA90A4F9E3426D96 /* BakerNative */;
+			targetProxy = C0DE0000000000000000AA12 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2146D9E7F063BF7875275FA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F4000000000000000000000B /* Baker.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BakerNative.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "App/Resources/PreviewContent";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_OTHER_PREPROCESSOR_FLAGS = "-traditional";
+				INFOPLIST_PREPROCESS = YES;
+				INFOPLIST_PREPROCESSOR_DEFINITIONS = "BAKER_ICLOUD_CONTAINER=iCloud.$(PRODUCT_BUNDLE_IDENTIFIER)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_NAME = baker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7391A40024BDA0CEA2F11C9B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B67DFFFC55AC6C6B16693061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		FA231E6011EC82FACFBAB33B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F4000000000000000000000B /* Baker.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BakerNative.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "App/Resources/PreviewContent";
+				ENABLE_PREVIEWS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				EXCLUDED_SOURCE_FILE_NAMES = FixtureAssets.xcassets;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_OTHER_PREPROCESSOR_FLAGS = "-traditional";
+				INFOPLIST_PREPROCESS = YES;
+				INFOPLIST_PREPROCESSOR_DEFINITIONS = "BAKER_ICLOUD_CONTAINER=iCloud.$(PRODUCT_BUNDLE_IDENTIFIER)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_NAME = baker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0DE0000000000000000AA08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.brandraft.baker.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = BakerNative;
+			};
+			name = Debug;
+		};
+		C0DE0000000000000000AA09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.brandraft.baker.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = BakerNative;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8CDB3448C1EF4FA70D24A77B /* Build configuration list for PBXNativeTarget "BakerNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA231E6011EC82FACFBAB33B /* Release */,
+				2146D9E7F063BF7875275FA9 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BFABC3F50B5408947569B4D2 /* Build configuration list for PBXProject "baker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7391A40024BDA0CEA2F11C9B /* Debug */,
+				B67DFFFC55AC6C6B16693061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0DE0000000000000000AA10 /* Build configuration list for PBXNativeTarget "BakerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0DE0000000000000000AA09 /* Release */,
+				C0DE0000000000000000AA08 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		98C7793E8E207ED0D240E63B /* XCLocalSwiftPackageReference "../packages/BakerNutrition" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../packages/BakerNutrition;
+		};
+		BC7E739CF952CF76E6DE6D78 /* XCLocalSwiftPackageReference "../packages/BakerLedger" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../packages/BakerLedger;
+		};
+		FB5000000000000000000003 /* XCLocalSwiftPackageReference "../packages/BakerCloud" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../packages/BakerCloud;
+		};
+		FD0000000000000000000203 /* XCLocalSwiftPackageReference "../packages/BakerFoodFacts" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../packages/BakerFoodFacts;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2546908F53275EBA90303FD2 /* BakerNutrition */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BakerNutrition;
+		};
+		7D71EEC6AEAFE769C268C9C5 /* BakerLedger */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BakerLedger;
+		};
+		FB5000000000000000000002 /* BakerCloud */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BakerCloud;
+		};
+		FD0000000000000000000202 /* BakerFoodFacts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FD0000000000000000000203 /* XCLocalSwiftPackageReference "../packages/BakerFoodFacts" */;
+			productName = BakerFoodFacts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 675F3F3F629E5AA183DC0487 /* Project object */;
+}

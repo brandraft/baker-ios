@@ -1,0 +1,25 @@
+# Swift / Xcode
+.build/
+.derivedData/
+*.xcarchive/
+xcuserdata/
+app/App/Config/Baker.local.xcconfig
+
+# Signing material never belongs here
+*.p8
+*.p12
+*.mobileprovision
+*.key
+
+# Evidence is produced per change, not committed
+screenshots/
+
+# OS and editor noise
+.DS_Store
+*.swp
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Python release checks
+__pycache__/

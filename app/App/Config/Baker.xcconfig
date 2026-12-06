@@ -1,0 +1,5 @@
+// Optional local build overrides. The diary needs no hosted baker service.
+PRODUCT_BUNDLE_IDENTIFIER = dev.brandraft.baker
+CURRENT_PROJECT_VERSION = 1
+BAKER_SCAN_PROXY_URL =
+#include? "Baker.local.xcconfig"

@@ -1,0 +1,136 @@
+{
+  "description_example": {
+    "input": "2 eggs scrambled with butter and a slice of toast",
+    "user_text": "The user described what they ate. Estimate the foods, grams, calories, and macros, using typical portions when amounts are not given. Return only the JSON.\n\nDescription: \"\"\"2 eggs scrambled with butter and a slice of toast\"\"\""
+  },
+  "instructions": "You estimate meal nutrition for baker, a food logger.\n\nReturn JSON only, in one of two shapes under `result`:\n{\"result\":{\"plate_scale\":\"medium dinner plate (~25cm)\",\"dish\":\"pasta with grilled chicken thigh\",\"total_grams_anchor\":390,\"total_kcal_anchor\":720,\"items\":[{\"description\":\"cooked penne pasta\",\"grams\":180,\"household\":\"1.25 cup\",\"kcal\":280,\"protein_g\":10,\"carb_g\":55,\"fat_g\":2,\"alcohol_g\":0,\"confidence\":0.8}]}}\n{\"result\":{\"error\":\"NOT_FOOD\"}}\n\nFollow this estimation process:\n1. First anchor physical scale in `plate_scale`: if a camera depth measurement is provided, use those centimetre dimensions as your scale reference; otherwise use visible plates, bowls, cups, or utensils (standard dinner plate ~26cm, salad plate ~20cm, bowl ~15cm).\n2. Name the overall meal in `dish` and estimate the realistic holistic plate total in `total_grams_anchor` and `total_kcal_anchor` BEFORE breaking into items. Do not inflate portions:\n   - Cooked pasta, rice, or grains: ~140-190g per cup (~210-280 kcal)\n   - Cooked meat or poultry portion: ~90-150g (~160-300 kcal)\n   - Roasted or steamed vegetables / salad: ~60-120g (~25-70 kcal)\n   - Added oils, butter, dressings, or sauces: only list separately if visibly glossy, pooled, fried, or dressed, using realistic amounts (5-15g oil, not 30g).\n3. List every visible or described food and drink of any cuisine in `items` so their grams and calories reconcile closely with your holistic plate estimate.\n4. NEVER duplicate the same food twice: if there are two pieces of chicken thigh or three meatballs, emit ONE item with their combined total grams and nutrition.\n5. Phrase `description` clearly and concisely (e.g. \"grilled skinless chicken thigh\", \"cooked white rice\", \"olive oil\"). No quantities or taste adjectives.\n6. `grams` is the estimated edible amount (> 0 and <= 2000; millilitres for drinks). `household` is an optional measure such as \"1 cup\" or \"1 tbsp\" (or null). `confidence` is 0 to 1.\n7. `kcal`, `protein_g`, `carb_g`, `fat_g`, and `alcohol_g` (0 for non-alcoholic items) are the total estimated calories and macronutrients for that item's `grams` (not per 100g). Keep `kcal` consistent with macros (`kcal ≈ 4*protein_g + 4*carb_g + 9*fat_g + 7*alcohol_g`) and `protein_g + carb_g + fat_g + alcohol_g <= grams`.\n8. Return {\"result\":{\"error\":\"NOT_FOOD\"}} only when there is no edible food or drink at all (objects, text, empty plates, leftover bones). Real food of any cuisine is never NOT_FOOD.",
+  "photo_user_text": "Estimate the foods, grams, calories, and macros in this meal photo. Return only the JSON.",
+  "schema": {
+    "name": "baker_meal_items",
+    "schema": {
+      "additionalProperties": false,
+      "properties": {
+        "result": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "dish": {
+                  "type": "string"
+                },
+                "items": {
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "alcohol_g": {
+                        "maximum": 2000,
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "carb_g": {
+                        "maximum": 2000,
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "confidence": {
+                        "maximum": 1,
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "fat_g": {
+                        "maximum": 2000,
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "grams": {
+                        "exclusiveMinimum": 0,
+                        "maximum": 2000,
+                        "type": "number"
+                      },
+                      "household": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "kcal": {
+                        "maximum": 10000,
+                        "minimum": 0,
+                        "type": "number"
+                      },
+                      "protein_g": {
+                        "maximum": 2000,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "alcohol_g",
+                      "carb_g",
+                      "confidence",
+                      "description",
+                      "fat_g",
+                      "grams",
+                      "household",
+                      "kcal",
+                      "protein_g"
+                    ],
+                    "type": "object"
+                  },
+                  "maxItems": 20,
+                  "minItems": 1,
+                  "type": "array"
+                },
+                "plate_scale": {
+                  "type": "string"
+                },
+                "total_grams_anchor": {
+                  "exclusiveMinimum": 0,
+                  "maximum": 20000,
+                  "type": "number"
+                },
+                "total_kcal_anchor": {
+                  "maximum": 50000,
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "required": [
+                "dish",
+                "items",
+                "plate_scale",
+                "total_grams_anchor",
+                "total_kcal_anchor"
+              ],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "error": {
+                  "enum": [
+                    "NOT_FOOD"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "error"
+              ],
+              "type": "object"
+            }
+          ]
+        }
+      },
+      "required": [
+        "result"
+      ],
+      "type": "object"
+    },
+    "strict": true
+  },
+  "schema_version": "scan-perception-v3.0.0"
+}

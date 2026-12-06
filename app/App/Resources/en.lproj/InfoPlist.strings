@@ -1,0 +1,2 @@
+"NSCameraUsageDescription" = "baker uses the camera to photograph meals, scan barcodes and read nutrition labels. Photos of labels are read on your iPhone.";
+"NSPhotoLibraryUsageDescription" = "baker needs photo library access to choose meal photos.";

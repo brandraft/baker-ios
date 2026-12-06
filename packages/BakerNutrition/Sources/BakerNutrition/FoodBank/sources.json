@@ -1,0 +1,59 @@
+{
+  "source_registry_version": "nutrition-sources-v0.4.0",
+  "sources": [
+    {
+      "key": "usda_fdc_sr_legacy",
+      "provider": "USDA FoodData Central",
+      "dataset": "SR Legacy (2018-04)",
+      "source_url": "https://fdc.nal.usda.gov/download-datasets",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central.",
+      "status": "ingested_food_bank",
+      "usage_notes": "Food bank fills gaps with SR Legacy rows; branded, restaurant-brand and baby-food rows are dropped. Release and checksum pinned in tools/FoodBankBuilder; counts in FoodBank/foodbank-manifest.json."
+    },
+    {
+      "key": "usda_fdc_foundation",
+      "provider": "USDA FoodData Central",
+      "dataset": "Foundation Foods (2026-04-30)",
+      "source_url": "https://fdc.nal.usda.gov/download-datasets",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central.",
+      "status": "ingested_food_bank",
+      "usage_notes": "Food bank prefers Foundation rows for raw ingredients. Release and checksum pinned in tools/FoodBankBuilder; counts in FoodBank/foodbank-manifest.json."
+    },
+    {
+      "key": "usda_fdc_fndds",
+      "provider": "USDA FoodData Central",
+      "dataset": "Survey (FNDDS 2021-2023, FDC release 2024-10-31)",
+      "source_url": "https://fdc.nal.usda.gov/download-datasets",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central.",
+      "status": "ingested_food_bank",
+      "usage_notes": "Food bank prefers FNDDS rows for prepared and as-eaten foods and household portions; baby foods, formulas and recipe-component rows are dropped. Release and checksum pinned in tools/FoodBankBuilder."
+    },
+    {
+      "key": "open_food_facts",
+      "provider": "Open Food Facts",
+      "dataset": "Open Food Facts product database",
+      "source_url": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
+      "license": "ODbL 1.0 database; Database Contents License contents; CC BY-SA images",
+      "license_url": "https://wiki.openfoodfacts.org/ODBL_License",
+      "attribution": "Open Food Facts contributors.",
+      "status": "live_lookup",
+      "usage_notes": "Not bundled. When the user scans or types a barcode, the app fetches that one product (GET /api/v2/product/{code}, name, brand, nutriments per 100 g, serving) and, after the user confirms it, stores it in their diary as an off:<gtin> custom food. Images are not fetched. The confirm screen and Settings credit Open Food Facts under the ODbL."
+    }
+  ],
+  "retired": [
+    {
+      "key": "manual_seed",
+      "note": "The seed catalog used for photo scans until phase C of docs/food-bank.md; removed. Meals saved from it keep their own per-100 g values and seed: food IDs."
+    },
+    {
+      "key": "manual_recipe_curated",
+      "note": "Recipe baselines of the retired seed catalog; removed with it."
+    }
+  ]
+}
